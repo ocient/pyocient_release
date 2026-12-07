@@ -1,5 +1,13 @@
 # Pyocient Release Notes
 
+## 3.10.1
+
+- Bug fixes.
+
+## 3.10.0
+
+- Bug fixes and internal updates.
+
 ## 3.9.0
 
 - Removed support for unencrypted connections and the CBC handshake.
